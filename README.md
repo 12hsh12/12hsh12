@@ -21,7 +21,6 @@
 B.S. in Computer Science and Engineering (Expected Feb. 2027)
 
 **Tracks**: Web Engineering, Mobile Software  
-**GPA**: 4.12 / 4.5 (Major GPA: 4.17)
 
 ---
 
